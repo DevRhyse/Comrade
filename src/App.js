@@ -1,11 +1,12 @@
 import './App.css';
-import { BrowserRouter, HashRouter as Router, Routes, Route, Link, useNavigate } from 'react-router-dom';
+import { HashRouter as Router, Routes, Route } from 'react-router-dom';
 import { Home } from './Pages/Home';
 import { Kitchen } from './Pages/Kitchen';
 import { Log } from './Pages/Log';
 import { Menuview } from './Pages/Menuview';
 import Seating from './Pages/Seating';
 import { Layout } from './Layout';
+import "./output.css";
 
 
 function App() {
