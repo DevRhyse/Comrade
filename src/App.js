@@ -1,24 +1,30 @@
-import logo from './logo.svg';
 import './App.css';
+import { BrowserRouter, HashRouter as Router, Routes, Route, Link, useNavigate } from 'react-router-dom';
+import { Home } from './Pages/Home';
+import { Kitchen } from './Pages/Kitchen';
+import { Log } from './Pages/Log';
+import { Menuview } from './Pages/Menuview';
+import Seating from './Pages/Seating';
+import { Layout } from './Layout';
+
 
 function App() {
+
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Router>
+      <Routes>
+        <Route element={<Layout/>}>
+          <Route path='/' element={<Home/>}/>
+          <Route path='/Kitchen' element={<Kitchen/>}/>
+          <Route path='/Log' element={<Log/>}/>
+          <Route path='/menuview' element={<Menuview/>}/>
+          <Route path='/Seating' element={<Seating/>}/>
+        </Route>
+
+      </Routes>
+    </Router>
+
   );
 }
 
