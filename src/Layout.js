@@ -6,10 +6,10 @@ import { NavBar } from "./Components/NavBar";
 export function Layout(){
     return(
         <div>
-            <NavBar/>
             <main>
                 <Outlet/>
             </main>
+            <NavBar/>
         </div>
     )
 }
