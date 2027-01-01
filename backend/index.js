@@ -2,7 +2,7 @@ import express from 'express'
 import bodyParser from 'body-parser'
 import cors from 'cors'
 import dotenv from 'dotenv'
-import employeeRoute from "./routes/employee.js"
+import orderRoute from "./routes/order.js"
 
 
 dotenv.config();
@@ -21,7 +21,7 @@ app.get('/', (req,res)=>{
     res.send('hello world!')
 })
 
-app.use("/api/employee", employeeRoute);
+app.use("/api/order", orderRoute);
 
 app.listen(PORT,()=>{
     console.log(`Listening on port ${PORT}`);
